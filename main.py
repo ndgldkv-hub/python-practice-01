@@ -51,7 +51,10 @@ while True:
             print("Результат:", a % b)
 
     elif operation == "^":
-        print("Результат:", a ** b)
+        if a == 0 and b == 0:
+            print("Ошибка: 0 в степени 0 не определено!")
+        else:
+            print("Результат:", a ** b)
 
     else:
         print("Ошибка: неизвестная операция!")
