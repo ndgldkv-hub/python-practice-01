@@ -1,0 +1,20 @@
+[2026-12-13 20:33:25] ZeroDivisionError:
+Division by zero.
+Message: Error while performing division.
+
+[2026-12-13 20:33:45] ValueError:
+Invalid input value.
+Message: Error while converting input to float.
+
+[2026-12-13 20:44:39] ValueError:
+Invalid input value.
+Message: Error while converting input to float.
+
+[2026-12-13 21:09:17] ValueError:
+Invalid input value.
+Message: Error while converting input to float.
+
+[2026-12-13 21:09:25] ValueError:
+Invalid input value.
+Message: Error while converting input to float.
+
